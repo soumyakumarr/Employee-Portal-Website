@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HR Portal</title>
+    <link rel="icon" href="./image/Accenture-Embleme.jpg">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+        header {
+            background-color: #333;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        nav ul {
+            list-style-type: none;
+            margin: 0;
+            padding: 0;
+        }
+        nav ul li {
+            display: inline;
+            margin-right: 20px;
+        }
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+        }
+        section {
+            padding: 20px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+        table, th, td {
+            border: 1px solid black;
+        }
+        th, td {
+            padding: 10px;
+            text-align: left;
+        }
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 10px;
+            position: fixed;
+            width: 100%;
+            bottom: 0;
+        }
+    </style>
+</head>
+<body>
+    <header>
+         <h1>Welcome to company HR portal</h1>
+         <nav>
+        <ul>
+     <li><a href="#employee-registration">Employee Registration</a></li>
+     <li><a href="#employee-directory">Employee Directory</a></li>
+     <li><a href="#contact-us">Contact Us</a></li>
+
+        </ul>
+        </nav>
+    </header>
+
+    <img src="./image/2-0-832592803-accenture2-0_16796-2.webp" style="width: 100%; height: 400px;"></image>
+
+    <section id="employee-registration">
+        <h2>Employee Registration</h2>
+        <p>fill in the details to register as a new <em>employee</em>.</p>
+        <form>
+
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name" required><br><br>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required><br><br>
+
+            <label for="password">Password:</label>
+            <input type="password" id="password" name="password" required><br><br>
+
+            <label for="age">Age:</label>
+            <input type="number" id="age" name="age" required><br><br>
+
+            <label for="role">Select role:</label>
+            <select>
+                <option>Software Engineer</option>
+                <option>HR Manager</option>
+                <option>Data Analyst</option>
+                <option>Product Manager</option>
+                <option>DevOps Engineer</option>
+            </select>
+            <br><br> 
+            <label for="joiningdate">Select Joining Date:</label>
+            <input type="date" id="joiningdate" name="joiningdate" required><br><br>
+
+            <input type="submit" value="Register">
+        </form>
+
+        <section id="employee-directory">
+            <h2>Employee Directory</h2>
+            <p>List of all registered employees:</p>
+            <table>
+                 <tr>
+                    <th>Employee ID</th>
+                    <th>Employee Name</th>
+                    <th>Employee Role</th>
+                    <th>Joining Date</th>
+                </tr>
+                <tr>
+                    <td>345</td>
+                    <td>soumya</td>
+                    <td>Software Engineer</td>
+                    <td>2023-01-15</td>
+                    </tr>
+                <tr>
+
+
+                    <td>346</td>
+                    <td>swati</td>
+                    <td>HR Manager</td>
+                    <td>2023-02-20</td>
+                </tr> 
+                <tr>
+                    <td>347</td>
+                    <td>deepika</td>
+                    <td>Data Analyst</td>
+                    <td>2023-03-10</td>
+            </table>
+        </section>
+        <section id="contact-us">
+            <h2>Contact Us</h2>
+            <p>If you have any questions or need assistance, please contact us:</p>
+            <ul>
+                <li>Email:soumyasingh43636@gmail.com
+                    <br>
+                    </li>
+
+                <li>Phone: +91 7256005001</li>
+                    <li>Address: JSpiders BTM Layout, Bangalore, India</li> <br>
+            </ul>
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3888.956084530087!2d77.59777967454562!3d12.910544116215037!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bae1522618aed9b%3A0xf4e2efa7117b4197!2sJSpiders%20BTM%20Layout!5e0!3m2!1sen!2sin!4v1772215434800!5m2!1sen!2sin" width="450" height="400" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </section>
+
+        <footer>
+            <p>&copy; 2026 Company HR Portal. All rights reserved.</p>
+        </footer>
+</body>
+</html>
